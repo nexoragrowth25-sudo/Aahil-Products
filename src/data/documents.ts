@@ -1,0 +1,338 @@
+export type DrawingGroup =
+  | "Fence Assemblies"
+  | "Mesh Systems"
+  | "Posts, Fixing & Gates"
+  | "Boundary Wall & Barriers";
+
+export interface DocumentItem {
+  id: string;
+  title: string;
+  category: "drawings" | "certificates";
+  group?: DrawingGroup;
+  description?: string;
+  fileUrl: string | null;
+  glbUrl?: string;
+  glbSize?: string;
+  modelThumbUrl?: string;
+  thumbUrl: string;
+  fileSize: string;
+  format: string;
+  note?: string;
+  originalUrl: string;
+  relatedProductSlugs?: string[];
+}
+
+export const ENGINEERING_DRAWINGS: DocumentItem[] = [
+  {
+    id: "358-weld-mesh",
+    title: "358 Weld Mesh System",
+    category: "drawings",
+    group: "Mesh Systems",
+    description:
+      "Interactive 3D reference model of the 358 Weld Mesh fencing system derived from the corresponding CAD engineering drawing PDF.",
+    fileUrl: "/assets/drawings/358_WELD_MESH_SYSTEM-Model.pdf",
+    glbUrl: "/assets/models/358_WELD_MESH_SYSTEM-Model.glb",
+    glbSize: "733 KB",
+    modelThumbUrl: "/assets/models/thumbs/358_WELD_MESH_SYSTEM-Model.png",
+    thumbUrl: "/assets/drawings/thumbs/358_WELD_MESH_SYSTEM-Model.jpg",
+    fileSize: "259 KB",
+    format: "PDF",
+    originalUrl: "https://www.aahilfenceandgabion.com/assets/img/drawings/358%20WELD%20MESH%20SYSTEM-Model.pdf",
+    relatedProductSlugs: ["3d-welded-wire-mesh"],
+  },
+  {
+    id: "5ft-fence-assembly",
+    title: "5ft Fence Assembly",
+    category: "drawings",
+    group: "Fence Assemblies",
+    description:
+      "Complete 5ft height perimeter fence assembly 3D model illustrating panel, post, and mounting arrangement from the assembly drawing.",
+    fileUrl: "/assets/drawings/5FT_FENCE_ASSEMBLY.pdf",
+    glbUrl: "/assets/models/5FT_FENCE_ASSEMBLY.glb",
+    glbSize: "784 KB",
+    modelThumbUrl: "/assets/models/thumbs/5FT_FENCE_ASSEMBLY.png",
+    thumbUrl: "/assets/drawings/thumbs/5FT_FENCE_ASSEMBLY.jpg",
+    fileSize: "70 KB",
+    format: "PDF",
+    originalUrl: "https://www.aahilfenceandgabion.com/assets/img/drawings/5FT%20FENCE%20ASSEMBLY.pdf",
+    relatedProductSlugs: ["3d-welded-wire-mesh", "chain-link-mesh"],
+  },
+  {
+    id: "5ft-fence-components",
+    title: "5ft Fence Components",
+    category: "drawings",
+    group: "Fence Assemblies",
+    description:
+      "Component-level 3D model showing individual hardware and structural parts for the 5ft fence assembly drawing.",
+    fileUrl: "/assets/drawings/5FT_FENCE_COMPONENTS.pdf",
+    glbUrl: "/assets/models/5FT_FENCE_COMPONENTS.glb",
+    glbSize: "538 KB",
+    modelThumbUrl: "/assets/models/thumbs/5FT_FENCE_COMPONENTS.png",
+    thumbUrl: "/assets/drawings/thumbs/5FT_FENCE_COMPONENTS.jpg",
+    fileSize: "19 KB",
+    format: "PDF",
+    originalUrl: "https://www.aahilfenceandgabion.com/assets/img/drawings/5FT%20FENCE%20COMPONENTS.pdf",
+    relatedProductSlugs: ["3d-welded-wire-mesh"],
+  },
+  {
+    id: "6ft-fence-assembly",
+    title: "6ft Fence Assembly",
+    category: "drawings",
+    group: "Fence Assemblies",
+    description:
+      "Complete 6ft height perimeter fence assembly 3D model illustrating full panel and post layout based on the CAD assembly drawing.",
+    fileUrl: "/assets/drawings/6FT_FENCE_ASSEMBLY.pdf",
+    glbUrl: "/assets/models/6FT_FENCE_ASSEMBLY.glb",
+    glbSize: "868 KB",
+    modelThumbUrl: "/assets/models/thumbs/6FT_FENCE_ASSEMBLY.png",
+    thumbUrl: "/assets/drawings/thumbs/6FT_FENCE_ASSEMBLY.jpg",
+    fileSize: "71 KB",
+    format: "PDF",
+    originalUrl: "https://www.aahilfenceandgabion.com/assets/img/drawings/6FT%20FENCE%20ASSEMBLY.pdf",
+    relatedProductSlugs: ["3d-welded-wire-mesh", "chain-link-mesh"],
+  },
+  {
+    id: "6ft-fence-components",
+    title: "6ft Fence Components",
+    category: "drawings",
+    group: "Fence Assemblies",
+    description:
+      "Individual structural parts and fitting components 3D model corresponding to the 6ft fence components CAD drawing.",
+    fileUrl: "/assets/drawings/6FT_FENCE_COMPONENTS.pdf",
+    glbUrl: "/assets/models/6FT_FENCE_COMPONENTS.glb",
+    glbSize: "580 KB",
+    modelThumbUrl: "/assets/models/thumbs/6FT_FENCE_COMPONENTS.png",
+    thumbUrl: "/assets/drawings/thumbs/6FT_FENCE_COMPONENTS.jpg",
+    fileSize: "19 KB",
+    format: "PDF",
+    originalUrl: "https://www.aahilfenceandgabion.com/assets/img/drawings/6FT%20FENCE%20COMPONENTS.pdf",
+    relatedProductSlugs: ["3d-welded-wire-mesh"],
+  },
+  {
+    id: "7ft-fence-assembly",
+    title: "7ft Fence Assembly",
+    category: "drawings",
+    group: "Fence Assemblies",
+    description:
+      "Full 7ft height perimeter fence assembly 3D model for higher-elevation security fencing based on the original assembly PDF.",
+    fileUrl: "/assets/drawings/7FT_FENCE_ASSEMBLY.pdf",
+    glbUrl: "/assets/models/7FT_FENCE_ASSEMBLY.glb",
+    glbSize: "952 KB",
+    modelThumbUrl: "/assets/models/thumbs/7FT_FENCE_ASSEMBLY.png",
+    thumbUrl: "/assets/drawings/thumbs/7FT_FENCE_ASSEMBLY.jpg",
+    fileSize: "74 KB",
+    format: "PDF",
+    originalUrl: "https://www.aahilfenceandgabion.com/assets/img/drawings/7FT%20FENCE%20ASSEMBLY.pdf",
+    relatedProductSlugs: ["3d-welded-wire-mesh", "chain-link-mesh"],
+  },
+  {
+    id: "7ft-fence-components",
+    title: "7ft Fence Components",
+    category: "drawings",
+    group: "Fence Assemblies",
+    description:
+      "Component-level 3D model detailing the individual posts, brackets, and structural elements of the 7ft fence system.",
+    fileUrl: "/assets/drawings/7FT_FENCE_COMPONENTS.pdf",
+    glbUrl: "/assets/models/7FT_FENCE_COMPONENTS.glb",
+    glbSize: "622 KB",
+    modelThumbUrl: "/assets/models/thumbs/7FT_FENCE_COMPONENTS.png",
+    thumbUrl: "/assets/drawings/thumbs/7FT_FENCE_COMPONENTS.jpg",
+    fileSize: "20 KB",
+    format: "PDF",
+    originalUrl: "https://www.aahilfenceandgabion.com/assets/img/drawings/7FT%20FENCE%20COMPONENTS.pdf",
+    relatedProductSlugs: ["3d-welded-wire-mesh"],
+  },
+  {
+    id: "mesh-system",
+    title: "Mesh System — Model Drawing",
+    category: "drawings",
+    group: "Mesh Systems",
+    description:
+      "Interactive 3D view of the standard modular mesh fencing system prepared directly from the corresponding CAD model drawing.",
+    fileUrl: "/assets/drawings/MESH_SYSTEM-Model.pdf",
+    glbUrl: "/assets/models/MESH_SYSTEM-Model.glb",
+    glbSize: "605 KB",
+    modelThumbUrl: "/assets/models/thumbs/MESH_SYSTEM-Model.png",
+    thumbUrl: "/assets/drawings/thumbs/MESH_SYSTEM-Model.jpg",
+    fileSize: "223 KB",
+    format: "PDF",
+    originalUrl: "https://www.aahilfenceandgabion.com/assets/img/drawings/MESH%20SYSTEM-Model.pdf",
+    relatedProductSlugs: ["3d-welded-wire-mesh"],
+  },
+  {
+    id: "unico-weld-mesh",
+    title: "Unico Weld Mesh System",
+    category: "drawings",
+    group: "Mesh Systems",
+    description:
+      "3D model of the Unico Weld Mesh fencing system allowing interactive rotation, zoom, and inspection alongside its CAD drawing.",
+    fileUrl: "/assets/drawings/UNICO_WELD_MESH_SYSTEM-Model.pdf",
+    glbUrl: "/assets/models/UNICO_WELD_MESH_SYSTEM-Model.glb",
+    glbSize: "609 KB",
+    modelThumbUrl: "/assets/models/thumbs/UNICO_WELD_MESH_SYSTEM-Model.png",
+    thumbUrl: "/assets/drawings/thumbs/UNICO_WELD_MESH_SYSTEM-Model.jpg",
+    fileSize: "165 KB",
+    format: "PDF",
+    originalUrl: "https://www.aahilfenceandgabion.com/assets/img/drawings/UNICO%20WELD%20MESH%20SYSTEM-Model.pdf",
+    relatedProductSlugs: ["3d-welded-wire-mesh"],
+  },
+  {
+    id: "boundary-wall",
+    title: "Boundary Wall Model",
+    category: "drawings",
+    group: "Boundary Wall & Barriers",
+    description:
+      "3D boundary wall reference model demonstrating perimeter wall layout and fencing alignment based on the source CAD file.",
+    fileUrl: "/assets/drawings/BOUNDRY_WALL_Model.pdf",
+    glbUrl: "/assets/models/BOUNDRY_WALL_Model.glb",
+    glbSize: "1.08 MB",
+    modelThumbUrl: "/assets/models/thumbs/BOUNDRY_WALL_Model.png",
+    thumbUrl: "/assets/drawings/thumbs/BOUNDRY_WALL_Model.jpg",
+    fileSize: "259 KB",
+    format: "PDF",
+    originalUrl: "https://www.aahilfenceandgabion.com/assets/img/drawings/BOUNDRY_WALL%20Model.pdf",
+    relatedProductSlugs: ["barbed-wire", "razor-wire-concertina-coil", "chain-link-mesh"],
+  },
+  {
+    id: "chainlink-fencing",
+    title: "Chainlink Fencing System",
+    category: "drawings",
+    group: "Mesh Systems",
+    description:
+      "Detailed 3D reference model of the Chainlink Fencing System reflecting the full post, wire, and mesh layout from the drawing PDF.",
+    fileUrl: "/assets/drawings/Chainlink_Fencing_System.pdf",
+    glbUrl: "/assets/models/Chainlink_Fencing_System.glb",
+    glbSize: "3.19 MB",
+    modelThumbUrl: "/assets/models/thumbs/Chainlink_Fencing_System.png",
+    thumbUrl: "/assets/drawings/thumbs/Chainlink_Fencing_System.jpg",
+    fileSize: "514 KB",
+    format: "PDF",
+    originalUrl: "https://www.aahilfenceandgabion.com/assets/img/drawings/Chainlink%20Fencing%20System.pdf",
+    relatedProductSlugs: ["chain-link-mesh"],
+  },
+  {
+    id: "barrier-drawing",
+    title: "Crowd Control Barrier Drawing",
+    category: "drawings",
+    group: "Boundary Wall & Barriers",
+    description:
+      "Interactive 3D structural model of the steel crowd control barrier prepared directly from BARRIER DRAWING.pdf.",
+    fileUrl: "/assets/drawings/BARRIER_DRAWING.pdf",
+    glbUrl: "/assets/models/BARRIER_DRAWING.glb",
+    glbSize: "318 KB",
+    modelThumbUrl: "/assets/models/thumbs/BARRIER_DRAWING.png",
+    thumbUrl: "/assets/drawings/thumbs/BARRIER_DRAWING.jpg",
+    fileSize: "64 KB",
+    format: "PDF",
+    originalUrl: "https://www.aahilfenceandgabion.com/assets/img/drawings/BARRIER%20DRAWING.pdf",
+    relatedProductSlugs: ["crowd-control-barrier"],
+  },
+  {
+    id: "post-fixing",
+    title: "Fencing Post Fixing (Option C — V02)",
+    category: "drawings",
+    group: "Posts, Fixing & Gates",
+    description:
+      "3D detail model of Fencing Post Fixing Option C (V02) illustrating anchoring and base-mounting geometry from the CAD drawing.",
+    fileUrl: "/assets/drawings/FENCING_POST_FIXING_Option_C_V02.pdf",
+    glbUrl: "/assets/models/FENCING_POST_FIXING_Option_C_V02.glb",
+    glbSize: "1.13 MB",
+    modelThumbUrl: "/assets/models/thumbs/FENCING_POST_FIXING_Option_C_V02.png",
+    thumbUrl: "/assets/drawings/thumbs/FENCING_POST_FIXING_Option_C_V02.jpg",
+    fileSize: "106 KB",
+    format: "PDF",
+    originalUrl: "https://www.aahilfenceandgabion.com/assets/img/drawings/FENCING%20POST%20FIXING_Option%20C_V02.pdf",
+    relatedProductSlugs: ["3d-welded-wire-mesh", "chain-link-mesh", "barbed-wire"],
+  },
+  {
+    id: "l-angle-post",
+    title: "L Angle Post Model",
+    category: "drawings",
+    group: "Posts, Fixing & Gates",
+    description:
+      "Structural L-Angle fencing post 3D model illustrating profile geometry and mounting detail from the source CAD file.",
+    fileUrl: "/assets/drawings/L_ANGLE_POST-Model.pdf",
+    glbUrl: "/assets/models/L_ANGLE_POST-Model.glb",
+    glbSize: "538 KB",
+    modelThumbUrl: "/assets/models/thumbs/L_ANGLE_POST-Model.png",
+    thumbUrl: "/assets/drawings/thumbs/L_ANGLE_POST-Model.jpg",
+    fileSize: "1.12 MB",
+    format: "PDF",
+    originalUrl: "https://www.aahilfenceandgabion.com/assets/img/drawings/L%20ANGLE%20POST-Model.pdf",
+    relatedProductSlugs: ["barbed-wire", "chain-link-mesh"],
+  },
+  {
+    id: "gate-drawing",
+    title: "Gate Drawing",
+    category: "drawings",
+    group: "Posts, Fixing & Gates",
+    description:
+      "Interactive 3D structural gate model generated from the original Gate Drawing CAD file for perimeter entry systems.",
+    fileUrl: "/assets/drawings/Gate_Drawing.pdf",
+    glbUrl: "/assets/models/Gate_Drawing.glb",
+    glbSize: "1.52 MB",
+    modelThumbUrl: "/assets/models/thumbs/Gate_Drawing.png",
+    thumbUrl: "/assets/drawings/thumbs/Gate_Drawing.jpg",
+    fileSize: "8.5 KB",
+    format: "PDF",
+    originalUrl: "https://www.aahilfenceandgabion.com/assets/img/drawings/Gate%20Drawing.pdf",
+    relatedProductSlugs: ["3d-welded-wire-mesh", "chain-link-mesh"],
+  },
+];
+
+export const CERTIFICATES: DocumentItem[] = [
+  {
+    id: "iso-9001-2015",
+    title: "ISO 9001:2015 Certificate",
+    category: "certificates",
+    fileUrl: "/assets/documents/iso.pdf",
+    thumbUrl: "/assets/documents/thumbs/iso.jpg",
+    fileSize: "158 KB",
+    format: "PDF",
+    originalUrl: "https://www.aahilfenceandgabion.com/assets/img/documents/iso.pdf",
+  },
+  {
+    id: "gst-certificate",
+    title: "GST Registration Certificate",
+    category: "certificates",
+    fileUrl: "/assets/documents/gst.pdf",
+    thumbUrl: "/assets/documents/thumbs/gst.jpg",
+    fileSize: "189 KB",
+    format: "PDF",
+    note: "GST No.: 27AAMCA0470F1ZU",
+    originalUrl: "https://www.aahilfenceandgabion.com/assets/img/documents/gst.pdf",
+  },
+  {
+    id: "udyam-aadhaar",
+    title: "Udyam Aadhaar Registration",
+    category: "certificates",
+    fileUrl: null,
+    thumbUrl: "/assets/documents/thumbs/udyamadhar.jpg",
+    fileSize: "Preview Image",
+    format: "JPG",
+    note: "Preview image available below; request the full certificate PDF directly from our sales team.",
+    originalUrl: "https://www.aahilfenceandgabion.com/assets/img/documents/udyamadhar.pdf",
+  },
+  {
+    id: "iec-certificate",
+    title: "IEC (Import Export Code) Certificate",
+    category: "certificates",
+    fileUrl: "/assets/documents/iec.pdf",
+    thumbUrl: "/assets/documents/thumbs/iec.jpg",
+    fileSize: "51 KB",
+    format: "PDF",
+    originalUrl: "https://www.aahilfenceandgabion.com/assets/img/documents/iec.pdf",
+  },
+  {
+    id: "msme-certificate",
+    title: "MSME Certificate",
+    category: "certificates",
+    fileUrl: "/assets/documents/msme.pdf",
+    thumbUrl: "/assets/documents/thumbs/msme.jpg",
+    fileSize: "183 KB",
+    format: "PDF",
+    originalUrl: "https://www.aahilfenceandgabion.com/assets/img/documents/msme.pdf",
+  },
+];
+
+export const ALL_DOCUMENTS: DocumentItem[] = [...ENGINEERING_DRAWINGS, ...CERTIFICATES];

@@ -65,6 +65,11 @@ const organizationSchema = {
     addressCountry: "IN",
   },
   taxID: SITE.gst,
+  sameAs: [
+    SITE.social.facebook,
+    "https://www.instagram.com/aahilfencegabion",
+    SITE.social.youtube,
+  ],
 };
 
 export default function RootLayout({
