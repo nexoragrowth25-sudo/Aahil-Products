@@ -1,0 +1,33 @@
+old_page,new_route,page_title,migration_status,notes
+index.php,/,Home,Migrated,"All hero headlines, company summary, mentor Mr. A.S. Logade, 4 categories, 6 client logos."
+about.php,/about,About Us,Migrated,"Est. 2013, overview, infrastructure, Vision, Mission, Goals, 6 working process steps (typo cleaned)."
+team.php,/about#leadership,Our Team,Flagged & Cleaned,Template placeholder names excluded; mentor Mr. A.S. Logade displayed faithfully.
+rnd.php,/about#rnd,R&D Lab (hidden),Migrated & Cleaned,Real R&D Lab copy migrated; leftover Stanley Screw Gun template text stripped.
+completed-projects.php,/gallery?tab=projects,Completed Projects,Migrated,"126 original project photos mapped (2 exact duplicates hidden in UI, preserved on disk)."
+gallery.php,/gallery,Image Gallery,Migrated,"150 original gallery photos mapped (3 exact duplicates hidden in UI, preserved on disk)."
+pmgallery.php,/gallery?tab=plant,Plant & Machinery,Migrated,13 original machinery photos with exact machine names from image labels.
+drawings.php,/downloads?tab=drawings,Drawings,Migrated,All 15 engineering drawing PDFs and JPG thumbnails downloaded and previewable.
+certificates.php,/downloads?tab=certificates,Certificates,Migrated (1 broken PDF),"ISO 9001:2015, GST, IEC, MSME PDFs migrated; udyamadhar.pdf was soft-404 on source (JPG preserved)."
+material-certificates.php,/downloads?tab=material-tests,Material Test Certificates,Empty on source,No PDFs existed on source; clean request state implemented.
+iscode.php,/downloads?tab=bis-is,BIS / IS Code Documents,Empty on source,No PDFs existed on source; clean request state implemented.
+contact.php,/contact,Contact Us,Migrated,"Address, phone +91 7620776956, email aahilmktg@gmail.com, Google Maps embed, working hours, enquiry form."
+pro_security-fences.php,/products/security-fencing,Security Fencing,Migrated,4 security fencing products.
+pro_gi-barbed-wire.php,/products/barbed-wire,Barbed Wire,Migrated,"Full specs, advantages, features, 2 images."
+pro_chainlink.php,/products/chain-link-mesh,Chain Link Mesh,Migrated,Description & 2 images; missing detailed gauge table flagged.
+pro_3d-welded-mesh.php,/products/3d-welded-wire-mesh,3D Welded Wire Mesh,Migrated,"Full specs, advantages, features, 3 images."
+pro_razor-tape-concertina-coil.php,/products/razor-wire-concertina-coil,Razor Wire Concertina Coil,Migrated,"Full specs, advantages, features, 3 images (duplicates removed)."
+pro_gabion-boxes.php,/products/gabion-mesh-products,Gabion Mesh Products,Migrated,5 core + 3 hidden real gabion products/services.
+pro_zinc-coated-gabion-boxes.php,/products/gabion,Gabion,Migrated,"Description, full spec table, sizes, advantages, 3 images."
+pro_rivet_mattress.php,/products/revet-mattress,Revet Mattress,Migrated,"Description, full spec table, sizes, 3 images."
+pro_rockfall-netting.php,/products/rockfall-netting,Rockfall Netting,Migrated,"Description, full 3-aperture spec table, roll sizes, 3 images."
+pro_sack-gabion.php,/products/sack-gabion,Sack Gabion,Migrated (1 missing img),Full spec table & 2 valid images; sack-gabions3.jpg returned HTTP 422.
+pro_soil_reinforcement.php,/products/soil-reinforcement-units,Soil Reinforcement Units,Migrated,Both vertical & inclined facing engineering tables migrated + poprecni.png diagram.
+pro_welded-wire-gabion.php,/products/welded-wire-gabion,Welded Wire Gabion (hidden),Migrated,"Full hidden real page with specs, advantages, features, 3 images."
+pro_zinc-pvc-coated-gabion-box.php,/products/zinc-pvc-coated-gabion-box,Zinc PVC Coated Gabion Box (hidden),Migrated,"Full hidden real page with specs, advantages, features, 3 images."
+pro_stabilization-service.php,/products/gabion-wall-design-construction,Gabion Wall Design & Construction (hidden),Migrated,"Full hidden real page with specs, advantages, features, 2 images."
+pro_fabrication_item.php,/products/fabrication-products,Fabrication Products,Migrated,4 fabrication products.
+pro_crowd-control-barrier.php,/products/crowd-control-barrier,Crowd Control Barrier,Migrated & Cleaned,3 real photos + BARRIER DRAWING.pdf linked; placeholder Basement Plumbing copy removed.
+pro_scaffolding-systems.php,/products/scaffolding,Scaffolding Systems,Migrated & Cleaned,Real systems/tube/frame scaffold copy + 3 photos; template bullets stripped.
+pro_wheelbarrow.php,/products/wheelbarrow,Wheelbarrow,Flagged,Source page erroneously held Gabion Box copy/images; excluded pending real data.
+pro_cmt.php,/products/concrete-mixing-tray,Concrete Mixing Tray,Migrated & Cleaned,Real description + 3 photos; copied gabion bullets removed.
+pro_colour-coated-roofing-sheet.php,/products/colour-coated-roofing-sheet,Colour Coated Roofing Sheet,Migrated & Cleaned,ccrs1.webp + hero_bg_1_6.jpg; Basement Plumbing copy & fake testimonials removed; ccrs2/3 HTTP 422.

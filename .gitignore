@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env*.local
+data/
+npm-debug.log*
+.DS_Store
+*.tsbuildinfo
+
+# Local raw source folders & large backup archives (optimized versions live in public/assets/)
+Aahil_Original_Website_Images.zip
+ElevenLabs_image_topaz-image-upscale_*.png
+AAHIL_Awards_And_Recognition_HD/
+images 01/
