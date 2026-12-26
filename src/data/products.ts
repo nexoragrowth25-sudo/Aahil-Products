@@ -653,7 +653,7 @@ export const PRODUCTS: ProductItem[] = [
     tagline: "Heavy-duty steel barriers for managing events, traffic flow, and public gatherings.",
     description: [
       "Sturdy steel crowd control barriers manufactured by Aahil Fence & Gabion for managing events, public gatherings, construction zones, and pedestrian flow in public and private spaces.",
-      "Engineering drawing PDF (BARRIER DRAWING.pdf) is available directly in our Document Library below.",
+      "Interactive 3D structural reference for the crowd control barrier is available in our 3D Space.",
     ],
     images: [
       "/assets/products/crowd-barrier-0.jpg",
@@ -662,7 +662,7 @@ export const PRODUCTS: ProductItem[] = [
     ],
     keySpecs: [
       { label: "Product Type", value: "Interlocking steel crowd control barrier" },
-      { label: "Technical Drawing", value: "Available as BARRIER DRAWING.pdf in Downloads" },
+      { label: "3D Reference", value: "Available interactively in 3D Space" },
     ],
     advantages: [
       "Sturdy fabricated steel frame built for repeated deployment.",
@@ -670,7 +670,7 @@ export const PRODUCTS: ProductItem[] = [
     ],
     features: [
       { title: "Fabricated In-House", description: "Cut, formed, and welded at our Raigad manufacturing unit." },
-      { title: "CAD Reference Available", description: "Download the verified barrier drawing directly from this page." },
+      { title: "3D Reference Available", description: "Inspect the barrier structure interactively in our 3D Space." },
     ],
     applications: ["Public events & gatherings", "Construction site perimeters", "Road & traffic diversions", "Civic & industrial facilities"],
     relatedSlugs: ["scaffolding", "concrete-mixing-tray", "wheelbarrow"],

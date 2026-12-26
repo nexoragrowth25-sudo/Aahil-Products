@@ -20,7 +20,10 @@ import {
   type DrawingGroup,
 } from "@/data/documents";
 
-type DocTab = "drawings" | "certificates" | "material-tests" | "bis-is";
+type DocTab = "certificates" | "material-tests" | "bis-is";
+
+// Toggle to `true` whenever 2D engineering drawing PDFs should be shown publicly again.
+const SHOW_ENGINEERING_DRAWINGS = false;
 
 const DRAWING_GROUPS: DrawingGroup[] = [
   "Fence Assemblies",
@@ -29,27 +32,38 @@ const DRAWING_GROUPS: DrawingGroup[] = [
   "Boundary Wall & Barriers",
 ];
 
-const TABS: { key: DocTab; label: string; count: number }[] = [
-  { key: "drawings", label: "Engineering Drawings", count: ENGINEERING_DRAWINGS.length },
+const TABS: { key: DocTab | "drawings"; label: string; count: number }[] = [
+  ...(SHOW_ENGINEERING_DRAWINGS
+    ? [{ key: "drawings" as const, label: "Engineering Drawings", count: ENGINEERING_DRAWINGS.length }]
+    : []),
   { key: "certificates", label: "Certificates", count: CERTIFICATES.length },
   { key: "material-tests", label: "Material Test Certificates", count: 0 },
   { key: "bis-is", label: "BIS / IS Codes", count: 0 },
 ];
 
+const ALLOWED_TABS: readonly string[] = SHOW_ENGINEERING_DRAWINGS
+  ? ["drawings", "certificates", "material-tests", "bis-is"]
+  : ["certificates", "material-tests", "bis-is"];
+
+const DEFAULT_TAB: DocTab | "drawings" = SHOW_ENGINEERING_DRAWINGS ? "drawings" : "certificates";
+
 export function DocumentLibrary() {
   const searchParams = useSearchParams();
-  const initialTab = searchParams.get("tab") as DocTab | null;
-  const [tab, setTab] = useState<DocTab>(
-    initialTab && ["drawings", "certificates", "material-tests", "bis-is"].includes(initialTab)
-      ? initialTab
-      : "drawings"
+  const initialTab = searchParams.get("tab");
+
+  const [tab, setTab] = useState<DocTab | "drawings">(
+    initialTab && ALLOWED_TABS.includes(initialTab)
+      ? (initialTab as DocTab | "drawings")
+      : DEFAULT_TAB
   );
   const [q, setQ] = useState("");
   const [previewDoc, setPreviewDoc] = useState<DocumentItem | null>(null);
 
   useEffect(() => {
-    if (initialTab && ["drawings", "certificates", "material-tests", "bis-is"].includes(initialTab)) {
-      setTab(initialTab);
+    if (initialTab && ALLOWED_TABS.includes(initialTab)) {
+      setTab(initialTab as DocTab | "drawings");
+    } else if (initialTab === "drawings" && !SHOW_ENGINEERING_DRAWINGS) {
+      setTab("certificates");
     }
   }, [initialTab]);
 
@@ -189,8 +203,8 @@ export function DocumentLibrary() {
         </div>
       )}
 
-      {/* Grouped Engineering Drawings */}
-      {tab === "drawings" && (
+      {/* Grouped Engineering Drawings (hidden while SHOW_ENGINEERING_DRAWINGS is false) */}
+      {SHOW_ENGINEERING_DRAWINGS && tab === "drawings" && (
         <div className="space-y-14">
           {DRAWING_GROUPS.map((groupName) => {
             const groupDocs = docs.filter((d) => d.group === groupName);

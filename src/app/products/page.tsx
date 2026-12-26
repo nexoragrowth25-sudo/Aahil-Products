@@ -16,7 +16,7 @@ export default function ProductsIndexPage() {
         index="01"
         eyebrow="Complete Catalog"
         title="Engineered products & systems"
-        subtitle="Explore our four specialized manufacturing divisions — complete with verified technical specifications, CAD reference drawings, and direct quotation requests."
+        subtitle="Explore our four specialized manufacturing divisions — complete with verified technical specifications, interactive 3D CAD references, and direct quotation requests."
         breadcrumbs={[{ label: "Products" }]}
         heroImage="/assets/hero/hero-fabrication-pro.jpg"
         heroImageAlt="Precision galvanized steel scaffolding and engineered wire mesh systems"

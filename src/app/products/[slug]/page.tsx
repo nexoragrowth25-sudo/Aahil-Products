@@ -284,8 +284,8 @@ export default async function ProductOrCategoryPage({ params }: PageProps) {
         </div>
       </section>
 
-      {/* Linked CAD Drawings */}
-      {linkedDrawings.length > 0 && (
+      {/* Linked CAD Drawings (hidden) */}
+      {false && linkedDrawings.length > 0 && (
         <section className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10 py-8">
           <div className="rounded-[26px] bg-[#1D1B19] text-white p-8 sm:p-10">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
